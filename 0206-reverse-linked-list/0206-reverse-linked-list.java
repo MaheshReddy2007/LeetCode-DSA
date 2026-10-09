@@ -9,28 +9,16 @@
  * }
  */
 class Solution {
-    static ListNode revHead;
-    static void insertAtHead(int val)
-    {
-        ListNode newNode = new ListNode(val);
-        if(revHead == null)
-        {
-            revHead = newNode;
-            return;
-        }
-        newNode.next = revHead;
-        revHead = newNode;
-    }
     public ListNode reverseList(ListNode head) {
-        if(head == null){
-            return head;
+        if(head == null) return head;
+        ListNode current = head;
+        ListNode prev = null;
+        while(current != null){
+           ListNode next = current.next;
+           current.next = prev;
+           prev = current;
+           current = next;
         }
-        revHead = null;
-        while(head!=null)
-        {
-            insertAtHead(head.val);
-            head = head.next;
-        }
-        return revHead;
+        return prev;
     }
 }
