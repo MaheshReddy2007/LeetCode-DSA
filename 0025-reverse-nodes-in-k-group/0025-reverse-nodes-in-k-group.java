@@ -10,33 +10,32 @@
  */
 class Solution {
     public ListNode reverseKGroup(ListNode head, int k) {
-        ArrayList<Integer> list = new ArrayList<>();
-        ListNode temp = head;
-        while(temp!=null)
+        if(head == null && k == 1) return head;
+        ListNode dummy = new ListNode(0);
+        dummy.next = head;
+        ListNode previousCluster = dummy;
+        while(true)
         {
-            list.add(temp.val);
-            temp = temp.next;
-        }
-        int i=0;
-        for(i = 0; i + k <= list.size(); i += k)
-        {
-            int left = i;
-            int right = i+k-1;
-            while(left<right)
+            ListNode kthNode = previousCluster;
+            for(int i=0;i<k && kthNode!=null ;i++)
             {
-                int temp2 = list.get(left);
-                list.set(left,list.get(right));
-                list.set(right,temp2);
-                left++;
-                right--;
+                kthNode = kthNode.next;
             }
+            if(kthNode == null) break;
+            ListNode nextCluster = kthNode.next;
+            ListNode prev = nextCluster;
+            ListNode current = previousCluster.next;
+            while(current!=nextCluster)
+            {
+                ListNode next = current.next;
+                current.next = prev;
+                prev = current;
+                current = next;
+            }
+            ListNode next = previousCluster.next;
+            previousCluster.next = kthNode;
+            previousCluster = next;
         }
-        temp = head;
-        for(int j=0;j<list.size();j++)
-        {
-            temp.val = list.get(j);
-            temp = temp.next;
-        }
-        return head;
+        return dummy.next;
     }
 }
