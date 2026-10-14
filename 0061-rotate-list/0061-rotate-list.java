@@ -11,26 +11,25 @@
 class Solution {
     public ListNode rotateRight(ListNode head, int k) {
         if(head == null || head.next == null) return head;
-        ArrayList<Integer> list = new ArrayList<>();
         ListNode temp = head;
-        while(temp!= null)
+        int size = 0;
+        ListNode prev = null;
+        while(temp!=null)
         {
-            list.add(temp.val);
+            size++;
+            prev = temp;
             temp = temp.next;
         }
-        k %= list.size();
+        k %= size;
         if(k == 0) return head;
-        int[] arr = new int[list.size()];
-        for(int i=0;i<list.size();i++)
-        {
-            arr[(i+k)%list.size()] = list.get(i);
-        }
+        prev.next = head;
         temp = head;
-        for(int i=0;i<arr.length;i++)
+        for(int i=0;i<size-k-1;i++)
         {
-            temp.val = arr[i];
             temp = temp.next;
         }
+        head = temp.next;
+        temp.next = null;
         return head;
     }
 }
