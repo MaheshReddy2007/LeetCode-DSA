@@ -18,6 +18,8 @@ class Solution {
             list.add(temp.val);
             temp = temp.next;
         }
+        k %= list.size();
+        if(k == 0) return head;
         int[] arr = new int[list.size()];
         for(int i=0;i<list.size();i++)
         {
