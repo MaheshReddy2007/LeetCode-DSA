@@ -10,6 +10,7 @@
  */
 class Solution {
     public ListNode rotateRight(ListNode head, int k) {
+        if(head == null || head.next == null) return head;
         ArrayList<Integer> list = new ArrayList<>();
         ListNode temp = head;
         while(temp!= null)
