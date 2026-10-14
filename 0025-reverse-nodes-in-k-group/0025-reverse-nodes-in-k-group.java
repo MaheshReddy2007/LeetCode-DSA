@@ -10,21 +10,22 @@
  */
 class Solution {
     public ListNode reverseKGroup(ListNode head, int k) {
-        if(head == null && k == 1) return head;
+        if(head == null || k == 1) return head;
         ListNode dummy = new ListNode(0);
         dummy.next = head;
-        ListNode previousCluster = dummy;
+        ListNode prevCluster = dummy;
         while(true)
         {
-            ListNode kthNode = previousCluster;
-            for(int i=0;i<k && kthNode!=null ;i++)
+            ListNode kthNode = prevCluster;
+            for(int i=1; i<=k && kthNode != null ;i++)
             {
                 kthNode = kthNode.next;
             }
             if(kthNode == null) break;
             ListNode nextCluster = kthNode.next;
+            ListNode groupStart = prevCluster.next;
+            ListNode current = prevCluster.next;
             ListNode prev = nextCluster;
-            ListNode current = previousCluster.next;
             while(current!=nextCluster)
             {
                 ListNode next = current.next;
@@ -32,9 +33,8 @@ class Solution {
                 prev = current;
                 current = next;
             }
-            ListNode next = previousCluster.next;
-            previousCluster.next = kthNode;
-            previousCluster = next;
+            prevCluster.next = kthNode;
+            prevCluster = groupStart;
         }
         return dummy.next;
     }
