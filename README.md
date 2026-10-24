@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/MaheshReddy2007/LeetCode-DSA/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/MaheshReddy2007/LeetCode-DSA/tree/master/0015-3sum) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/MaheshReddy2007/LeetCode-DSA/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0042-trapping-rain-water](https://github.com/MaheshReddy2007/LeetCode-DSA/tree/master/0042-trapping-rain-water) |
 | [0061-rotate-list](https://github.com/MaheshReddy2007/LeetCode-DSA/tree/master/0061-rotate-list) |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/MaheshReddy2007/LeetCode-DSA/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0141-linked-list-cycle](https://github.com/MaheshReddy2007/LeetCode-DSA/tree/master/0141-linked-list-cycle) |
@@ -71,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/MaheshReddy2007/LeetCode-DSA/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/MaheshReddy2007/LeetCode-DSA/tree/master/0015-3sum) |
+| [0042-trapping-rain-water](https://github.com/MaheshReddy2007/LeetCode-DSA/tree/master/0042-trapping-rain-water) |
 | [0283-move-zeroes](https://github.com/MaheshReddy2007/LeetCode-DSA/tree/master/0283-move-zeroes) |
 | [0496-next-greater-element-i](https://github.com/MaheshReddy2007/LeetCode-DSA/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/MaheshReddy2007/LeetCode-DSA/tree/master/0503-next-greater-element-ii) |
@@ -78,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/MaheshReddy2007/LeetCode-DSA/tree/master/0042-trapping-rain-water) |
 | [0143-reorder-list](https://github.com/MaheshReddy2007/LeetCode-DSA/tree/master/0143-reorder-list) |
 | [0234-palindrome-linked-list](https://github.com/MaheshReddy2007/LeetCode-DSA/tree/master/0234-palindrome-linked-list) |
 | [0496-next-greater-element-i](https://github.com/MaheshReddy2007/LeetCode-DSA/tree/master/0496-next-greater-element-i) |
@@ -88,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Monotonic Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/MaheshReddy2007/LeetCode-DSA/tree/master/0042-trapping-rain-water) |
 | [0496-next-greater-element-i](https://github.com/MaheshReddy2007/LeetCode-DSA/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/MaheshReddy2007/LeetCode-DSA/tree/master/0503-next-greater-element-ii) |
 | [0901-online-stock-span](https://github.com/MaheshReddy2007/LeetCode-DSA/tree/master/0901-online-stock-span) |
@@ -130,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/MaheshReddy2007/LeetCode-DSA/tree/master/0042-trapping-rain-water) |
 | [0070-climbing-stairs](https://github.com/MaheshReddy2007/LeetCode-DSA/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/MaheshReddy2007/LeetCode-DSA/tree/master/0509-fibonacci-number) |
 ## Memoization
