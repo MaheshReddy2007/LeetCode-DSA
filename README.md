@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/MaheshReddy2007/LeetCode-DSA/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/MaheshReddy2007/LeetCode-DSA/tree/master/0015-3sum) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/MaheshReddy2007/LeetCode-DSA/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0061-rotate-list](https://github.com/MaheshReddy2007/LeetCode-DSA/tree/master/0061-rotate-list) |
@@ -68,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/MaheshReddy2007/LeetCode-DSA/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/MaheshReddy2007/LeetCode-DSA/tree/master/0015-3sum) |
 | [0283-move-zeroes](https://github.com/MaheshReddy2007/LeetCode-DSA/tree/master/0283-move-zeroes) |
 | [0496-next-greater-element-i](https://github.com/MaheshReddy2007/LeetCode-DSA/tree/master/0496-next-greater-element-i) |
@@ -143,4 +145,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/MaheshReddy2007/LeetCode-DSA/tree/master/0023-merge-k-sorted-lists) |
+## Greedy
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/MaheshReddy2007/LeetCode-DSA/tree/master/0011-container-with-most-water) |
 <!---LeetCode Topics End-->
