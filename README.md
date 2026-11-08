@@ -76,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/MaheshReddy2007/LeetCode-DSA/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/MaheshReddy2007/LeetCode-DSA/tree/master/0015-3sum) |
 | [0042-trapping-rain-water](https://github.com/MaheshReddy2007/LeetCode-DSA/tree/master/0042-trapping-rain-water) |
+| [0209-minimum-size-subarray-sum](https://github.com/MaheshReddy2007/LeetCode-DSA/tree/master/0209-minimum-size-subarray-sum) |
 | [0239-sliding-window-maximum](https://github.com/MaheshReddy2007/LeetCode-DSA/tree/master/0239-sliding-window-maximum) |
 | [0283-move-zeroes](https://github.com/MaheshReddy2007/LeetCode-DSA/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/MaheshReddy2007/LeetCode-DSA/tree/master/0485-max-consecutive-ones) |
@@ -169,6 +170,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sliding Window
 |  |
 | ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/MaheshReddy2007/LeetCode-DSA/tree/master/0209-minimum-size-subarray-sum) |
 | [0239-sliding-window-maximum](https://github.com/MaheshReddy2007/LeetCode-DSA/tree/master/0239-sliding-window-maximum) |
 | [0643-maximum-average-subarray-i](https://github.com/MaheshReddy2007/LeetCode-DSA/tree/master/0643-maximum-average-subarray-i) |
 | [0713-subarray-product-less-than-k](https://github.com/MaheshReddy2007/LeetCode-DSA/tree/master/0713-subarray-product-less-than-k) |
@@ -179,11 +181,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/MaheshReddy2007/LeetCode-DSA/tree/master/0209-minimum-size-subarray-sum) |
 | [0713-subarray-product-less-than-k](https://github.com/MaheshReddy2007/LeetCode-DSA/tree/master/0713-subarray-product-less-than-k) |
 | [1004-max-consecutive-ones-iii](https://github.com/MaheshReddy2007/LeetCode-DSA/tree/master/1004-max-consecutive-ones-iii) |
 ## Prefix Sum
 |  |
 | ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/MaheshReddy2007/LeetCode-DSA/tree/master/0209-minimum-size-subarray-sum) |
 | [0713-subarray-product-less-than-k](https://github.com/MaheshReddy2007/LeetCode-DSA/tree/master/0713-subarray-product-less-than-k) |
 | [1004-max-consecutive-ones-iii](https://github.com/MaheshReddy2007/LeetCode-DSA/tree/master/1004-max-consecutive-ones-iii) |
 ## Queue
