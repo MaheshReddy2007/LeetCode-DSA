@@ -1,62 +1,36 @@
 class Solution {
     public String minWindow(String s, String t) {
-        if (t.length() == 0 || s.length() < t.length())
+        if (t.isEmpty() || s.isEmpty()) {
             return "";
-
-        HashMap<Character, Integer> map1 = new HashMap<>();
-        HashMap<Character, Integer> map2 = new HashMap<>();
-
-        for (int i = 0; i < t.length(); i++) {
-            char ch = t.charAt(i);
-            map1.put(ch, map1.getOrDefault(ch, 0) + 1);
         }
-
-        int left = 0;
-        int minLength = Integer.MAX_VALUE;
-        int start = 0;
-
+        HashMap<Character, Integer> tMap = new HashMap<>();
+        HashMap<Character, Integer> sMap = new HashMap<>();
+        for (int i = 0; i < t.length(); i++) {
+            tMap.put(t.charAt(i), tMap.getOrDefault(t.charAt(i), 0) + 1);
+        }
+        String result = "";
+        int left = 0, tracker = t.length();
         for (int right = 0; right < s.length(); right++) {
-
             char ch = s.charAt(right);
-            map2.put(ch, map2.getOrDefault(ch, 0) + 1);
-
-            while (isValid(map1, map2)) {
-
-                int currentLength = right - left + 1;
-
-                if (currentLength < minLength) {
-                    minLength = currentLength;
-                    start = left;
+            if (tMap.containsKey(ch) && tMap.get(ch) > sMap.getOrDefault(ch, 0)) {
+                tracker--;
+            }
+            sMap.put(ch, sMap.getOrDefault(ch, 0) + 1);
+            while (tracker == 0) {
+                if (result.isEmpty() || right - left + 1 < result.length()) {
+                    result = s.substring(left, right + 1);
                 }
+                char leftChar = s.charAt(left);
 
-                char removed = s.charAt(left);
+                sMap.put(leftChar, sMap.get(leftChar) - 1);
 
-                map2.put(removed, map2.get(removed) - 1);
-
-                if (map2.get(removed) == 0) {
-                    map2.remove(removed);
+                if (tMap.containsKey(leftChar) && tMap.get(leftChar) > sMap.get(leftChar)) {
+                    tracker++;
                 }
 
                 left++;
             }
         }
-
-        return minLength == Integer.MAX_VALUE
-                ? ""
-                : s.substring(start, start + minLength);
-    }
-
-    private boolean isValid(
-            HashMap<Character, Integer> map1,
-            HashMap<Character, Integer> map2) {
-
-        for (char ch : map1.keySet()) {
-
-            if (map2.getOrDefault(ch, 0) < map1.get(ch)) {
-                return false;
-            }
-        }
-
-        return true;
+        return result;
     }
 }
