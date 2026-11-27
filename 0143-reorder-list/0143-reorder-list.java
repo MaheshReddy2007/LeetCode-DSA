@@ -10,27 +10,23 @@
  */
 class Solution {
     public void reorderList(ListNode head) {
-        ArrayList<Integer> list = new ArrayList<>();
-        ListNode temp = head;
-        while(temp!=null)
+        if(head.next == null || head.next.next == null) return;
+        ArrayList<ListNode> list = new ArrayList<>();
+        ListNode current = head;
+        while(current!=null)
         {
-            list.add(temp.val);
-            temp = temp.next;
+            list.add(current);
+            current = current.next;
         }
-        int left = 0;
-        int right = list.size()-1;
-        temp = head;
+        int left = 0, right = list.size()-1;
         while(left<right)
         {
-            temp.val = list.get(left);
-            temp = temp.next;
+            list.get(left).next = list.get(right);
             left++;
-            temp.val = list.get(right);
-            temp = temp.next;
+            if(left == right) break;
+            list.get(right).next = list.get(left);
             right--;
-            if(left==right){
-            temp.val = list.get(left);
         }
-        }
+        list.get(left).next = null;
     }
 }
