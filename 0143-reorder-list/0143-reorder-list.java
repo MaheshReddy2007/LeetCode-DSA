@@ -11,22 +11,33 @@
 class Solution {
     public void reorderList(ListNode head) {
         if(head.next == null || head.next.next == null) return;
-        ArrayList<ListNode> list = new ArrayList<>();
-        ListNode current = head;
+        ListNode slow = head;
+        ListNode fast = head;
+        while(fast!=null && fast.next!=null)
+        {
+            slow = slow.next;
+            fast = fast.next.next;
+        }
+        ListNode prev = null;
+        ListNode current = slow.next;
+        slow.next = null;
         while(current!=null)
         {
-            list.add(current);
-            current = current.next;
+            ListNode next = current.next;
+            current.next = prev;
+            prev = current;
+            current = next;
         }
-        int left = 0, right = list.size()-1;
-        while(left<right)
+        ListNode left = head;
+        ListNode right = prev;
+        while(right!=null)
         {
-            list.get(left).next = list.get(right);
-            left++;
-            if(left == right) break;
-            list.get(right).next = list.get(left);
-            right--;
+            ListNode next1 = left.next;
+            ListNode next2 = right.next;
+            left.next = right;
+            right.next = next1;
+            left = next1;
+            right = next2;
         }
-        list.get(left).next = null;
     }
 }
