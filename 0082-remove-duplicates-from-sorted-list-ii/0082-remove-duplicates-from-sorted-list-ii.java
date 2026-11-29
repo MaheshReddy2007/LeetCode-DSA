@@ -10,26 +10,25 @@
  */
 class Solution {
     public ListNode deleteDuplicates(ListNode head) {
+        if(head == null || head.next == null) return head;
+        ListNode current = head;
         ListNode dummy = new ListNode(0);
-        dummy.next = head;
-
         ListNode prev = dummy;
-        ListNode curr = head;
-
-        while (curr != null) {
-            if (curr.next != null && curr.val == curr.next.val) {
-                while (curr.next != null && curr.val == curr.next.val) {
-                    curr = curr.next;
+        while(current!=null && current.next!=null)
+        {
+            if(current.val == current.next.val)
+            {
+                while(current.next!=null && current.val == current.next.val)
+                {
+                    current = current.next;
                 }
-
-                prev.next = curr.next;
-            } else {
-                prev = curr;
+                prev.next = current.next;
+            }else{
+                prev.next = current;
+                prev = prev.next;
             }
-
-            curr = curr.next;
+            current = current.next;
         }
-
         return dummy.next;
     }
 }
