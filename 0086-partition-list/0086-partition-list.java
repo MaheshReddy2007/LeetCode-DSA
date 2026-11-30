@@ -11,33 +11,26 @@
 class Solution {
     public ListNode partition(ListNode head, int x) {
         if(head == null || head.next == null) return head;
-        ArrayList<Integer> list = new ArrayList<>();
+        ListNode smallNodes = new ListNode(0);
+        ListNode largeNodes = new ListNode(0);
+
+        ListNode small = smallNodes;
+        ListNode large = largeNodes;
         ListNode current = head;
         while(current!=null)
         {
             if(current.val<x)
             {
-                list.add(current.val);
+                small.next = current;
+                small = small.next;
+            }else{
+                large.next = current;
+                large = large.next;
             }
             current = current.next;
         }
-        current = head;
-        while(current!=null)
-        {
-            if(current.val>=x)
-            {
-                list.add(current.val);
-            }
-            current = current.next;
-        }
-        current = head;
-        int index = 0;
-        while(current!=null)
-        {
-            current.val = list.get(index);
-            index++;
-            current = current.next;
-        }
-        return head;
+        large.next = null;
+        small.next = largeNodes.next;
+        return smallNodes.next;
     }
 }
