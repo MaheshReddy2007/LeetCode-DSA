@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0203-remove-linked-list-elements](https://github.com/MaheshReddy2007/LeetCode-DSA/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/MaheshReddy2007/LeetCode-DSA/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/MaheshReddy2007/LeetCode-DSA/tree/master/0234-palindrome-linked-list) |
+| [0445-add-two-numbers-ii](https://github.com/MaheshReddy2007/LeetCode-DSA/tree/master/0445-add-two-numbers-ii) |
 | [1019-next-greater-node-in-linked-list](https://github.com/MaheshReddy2007/LeetCode-DSA/tree/master/1019-next-greater-node-in-linked-list) |
 | [1472-design-browser-history](https://github.com/MaheshReddy2007/LeetCode-DSA/tree/master/1472-design-browser-history) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/MaheshReddy2007/LeetCode-DSA/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
@@ -107,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0143-reorder-list](https://github.com/MaheshReddy2007/LeetCode-DSA/tree/master/0143-reorder-list) |
 | [0225-implement-stack-using-queues](https://github.com/MaheshReddy2007/LeetCode-DSA/tree/master/0225-implement-stack-using-queues) |
 | [0234-palindrome-linked-list](https://github.com/MaheshReddy2007/LeetCode-DSA/tree/master/0234-palindrome-linked-list) |
+| [0445-add-two-numbers-ii](https://github.com/MaheshReddy2007/LeetCode-DSA/tree/master/0445-add-two-numbers-ii) |
 | [0496-next-greater-element-i](https://github.com/MaheshReddy2007/LeetCode-DSA/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/MaheshReddy2007/LeetCode-DSA/tree/master/0503-next-greater-element-ii) |
 | [0901-online-stock-span](https://github.com/MaheshReddy2007/LeetCode-DSA/tree/master/0901-online-stock-span) |
@@ -142,6 +144,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/MaheshReddy2007/LeetCode-DSA/tree/master/0002-add-two-numbers) |
 | [0050-powx-n](https://github.com/MaheshReddy2007/LeetCode-DSA/tree/master/0050-powx-n) |
 | [0070-climbing-stairs](https://github.com/MaheshReddy2007/LeetCode-DSA/tree/master/0070-climbing-stairs) |
+| [0445-add-two-numbers-ii](https://github.com/MaheshReddy2007/LeetCode-DSA/tree/master/0445-add-two-numbers-ii) |
 | [0509-fibonacci-number](https://github.com/MaheshReddy2007/LeetCode-DSA/tree/master/0509-fibonacci-number) |
 ## Divide and Conquer
 |  |
