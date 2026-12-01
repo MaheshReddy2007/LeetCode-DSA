@@ -11,24 +11,21 @@
 class Solution {
     public int[] nextLargerNodes(ListNode head) {
         ArrayList<Integer> list = new ArrayList<>();
-        ListNode current = head;
-        while (current != null) {
-            ListNode j = current.next;
-            int greatest = 0;
-            while (j != null) {
-                if (j.val > current.val) {
-                    greatest = j.val;
-                    break;
-                }
-                j = j.next;
-            }
-            list.add(greatest);
-            current = current.next;
-
+        while(head!=null)
+        {
+            list.add(head.val);
+            head = head.next;
         }
         int[] arr = new int[list.size()];
-        for (int i = 0; i < list.size(); i++) {
-            arr[i] = list.get(i);
+        Stack<Integer> stack = new Stack<>();
+        for(int i=0;i<arr.length;i++)
+        {
+            while(!stack.isEmpty() && list.get(stack.peek())<list.get(i))
+            {
+                arr[stack.peek()] = list.get(i);
+                stack.pop();
+            }
+            stack.push(i);
         }
         return arr;
     }
