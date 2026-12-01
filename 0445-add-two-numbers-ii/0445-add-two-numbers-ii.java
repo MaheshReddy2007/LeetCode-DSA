@@ -9,8 +9,9 @@
  * }
  */
 class Solution {
-    public ListNode addTwoNumbers(ListNode l1, ListNode l2) {
-        ListNode current = l1;
+    private static ListNode reverse(ListNode head)
+    {
+        ListNode current = head;
         ListNode prev = null;
         while(current!=null)
         {
@@ -19,19 +20,13 @@ class Solution {
             prev = current;
             current = next;
         }
-        l1 = prev;
-        current = l2;
-        prev = null;
-        while(current!=null)
-        {
-            ListNode next = current.next;
-            current.next = prev;
-            prev = current;
-            current = next;
-        }
-        l2 = prev;
+        return prev;
+    }
+    public ListNode addTwoNumbers(ListNode l1, ListNode l2) {
+        l1 = reverse(l1);
+        l2 = reverse(l2);
         ListNode dummy = new ListNode(0);
-        current = dummy;
+        ListNode current = dummy;
         int carry = 0;
         while(l1!=null || l2!=null || carry!=0)
         {
@@ -50,15 +45,6 @@ class Solution {
             current.next = new ListNode(sum%10);
             current = current.next;
         }
-        current = dummy.next;
-        prev = null;
-        while(current!=null)
-        {
-            ListNode next = current.next;
-            current.next = prev;
-            prev = current;
-            current = next;
-        }
-        return prev;
+        return reverse(dummy.next);
     }
 }
