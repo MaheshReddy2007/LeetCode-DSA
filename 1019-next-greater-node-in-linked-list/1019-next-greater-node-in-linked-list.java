@@ -12,33 +12,24 @@ class Solution {
     public int[] nextLargerNodes(ListNode head) {
         ArrayList<Integer> list = new ArrayList<>();
         ListNode current = head;
-        while(current!=null)
-        {
+        while (current != null) {
             ListNode j = current.next;
-            int greatest = current.val;
-            while(j!=null)
-            {
-                if(j.val>greatest)
-                {
+            int greatest = 0;
+            while (j != null) {
+                if (j.val > current.val) {
                     greatest = j.val;
                     break;
                 }
                 j = j.next;
             }
-            if(greatest == current.val)
-            {
-                list.add(0);
-            }else{
             list.add(greatest);
-            }
             current = current.next;
-            
+
         }
-        int [] arr = new int[list.size()];
-        for(int i=0;i<list.size();i++)
-        {
+        int[] arr = new int[list.size()];
+        for (int i = 0; i < list.size(); i++) {
             arr[i] = list.get(i);
         }
         return arr;
-    } 
+    }
 }
