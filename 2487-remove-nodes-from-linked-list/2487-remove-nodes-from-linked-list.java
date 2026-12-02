@@ -10,35 +10,36 @@
  */
 class Solution {
     public ListNode removeNodes(ListNode head) {
-        Stack<Integer> stack1 = new Stack<>();
-        Stack<Integer> stack2 = new Stack<>();
-        ListNode current = head;
-        while(current!=null)
-        {
-            stack1.push(current.val);
-            current = current.next;
-        }
-        ListNode dummy = new ListNode(0);
-        current = dummy;
-        while(!stack1.isEmpty())
-        {
-            if(stack2.isEmpty() || stack1.peek()>=stack2.peek())
-            {
-                stack2.push(stack1.pop());
-                current.next = new ListNode(stack2.peek());
-                current = current.next;
-            }else{
-                stack1.pop();
-            }
-        }
+        if(head == null) return head;
         ListNode prev = null;
-        current = dummy.next;
+        while(head!=null)
+        {
+            ListNode next = head.next;
+            head.next = prev;
+            prev = head;
+            head = next;
+        }
+        head = prev;
+        ListNode current = head.next;
+        prev = head;
         while(current!=null)
         {
             ListNode next = current.next;
-            current.next = prev;
-            prev = current;
+            if(prev.val <= current.val)
+            {
+                prev.next = current;
+                prev = prev.next;
+            }
             current = next;
+        }
+        prev.next = null;
+        prev = null;
+        while(head!=null)
+        {
+            ListNode next = head.next;
+            head.next = prev;
+            prev = head;
+            head = next;
         }
         return prev;
     }
