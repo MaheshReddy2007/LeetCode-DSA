@@ -10,10 +10,10 @@
  */
 class Solution {
     public ListNode removeNodes(ListNode head) {
-        if(head == null) return head;
+        if (head == null)
+            return head;
         ListNode prev = null;
-        while(head!=null)
-        {
+        while (head != null) {
             ListNode next = head.next;
             head.next = prev;
             prev = head;
@@ -21,21 +21,20 @@ class Solution {
         }
         head = prev;
         ListNode current = head.next;
-        prev = head;
-        while(current!=null)
-        {
-            ListNode next = current.next;
-            if(prev.val <= current.val)
-            {
-                prev.next = current;
-                prev = prev.next;
+
+        while (current != null) {
+            while (current != null) {
+                if (prev.val <= current.val) {
+                    prev.next = current;
+                    prev = prev.next;
+                }
+
+                current = current.next;
             }
-            current = next;
         }
         prev.next = null;
         prev = null;
-        while(head!=null)
-        {
+        while (head != null) {
             ListNode next = head.next;
             head.next = prev;
             prev = head;
