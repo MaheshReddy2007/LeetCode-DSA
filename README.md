@@ -98,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/MaheshReddy2007/LeetCode-DSA/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/MaheshReddy2007/LeetCode-DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0042-trapping-rain-water](https://github.com/MaheshReddy2007/LeetCode-DSA/tree/master/0042-trapping-rain-water) |
+| [0078-subsets](https://github.com/MaheshReddy2007/LeetCode-DSA/tree/master/0078-subsets) |
 | [0088-merge-sorted-array](https://github.com/MaheshReddy2007/LeetCode-DSA/tree/master/0088-merge-sorted-array) |
 | [0209-minimum-size-subarray-sum](https://github.com/MaheshReddy2007/LeetCode-DSA/tree/master/0209-minimum-size-subarray-sum) |
 | [0239-sliding-window-maximum](https://github.com/MaheshReddy2007/LeetCode-DSA/tree/master/0239-sliding-window-maximum) |
@@ -275,4 +276,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0543-diameter-of-binary-tree](https://github.com/MaheshReddy2007/LeetCode-DSA/tree/master/0543-diameter-of-binary-tree) |
+## Backtracking
+|  |
+| ------- |
+| [0078-subsets](https://github.com/MaheshReddy2007/LeetCode-DSA/tree/master/0078-subsets) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0078-subsets](https://github.com/MaheshReddy2007/LeetCode-DSA/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
