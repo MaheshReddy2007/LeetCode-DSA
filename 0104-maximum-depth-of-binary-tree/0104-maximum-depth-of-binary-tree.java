@@ -16,20 +16,8 @@
 class Solution {
     public int maxDepth(TreeNode root) {
         if(root == null) return 0;
-        ArrayDeque<TreeNode> queue = new ArrayDeque<>();
-        queue.offer(root);
-        int depth = 0;
-        while(!queue.isEmpty())
-        {
-            int size = queue.size();
-            for(int i=0;i<size;i++)
-            {
-                TreeNode current = queue.poll();
-                if(current.left!=null) queue.offer(current.left);
-                if(current.right!=null) queue.offer(current.right);
-            }
-            depth++;
-        }
-        return depth;
-    }
+        int left = maxDepth(root.left);
+        int right = maxDepth(root.right);
+        return Math.max(left,right)+1;
+    } 
 }
