@@ -14,14 +14,12 @@
  * }
  */
 class Solution {
-    boolean contains = false;
+
     public boolean isSubtree(TreeNode root, TreeNode subRoot) {
         if(subRoot == null) return true;
-        if(root == null) return contains;
-        isSubtree(root.left,subRoot);
-        isSubtree(root.right,subRoot);
-        if(isContains(root,subRoot)) contains = true;
-        return contains;
+        if(root == null) return false;
+        if(isContains(root,subRoot)) return true;
+        return isSubtree(root.left,subRoot) || isSubtree(root.right,subRoot);
     }
     private boolean isContains(TreeNode root,TreeNode subRoot)
     {
