@@ -266,6 +266,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0104-maximum-depth-of-binary-tree](https://github.com/MaheshReddy2007/LeetCode-DSA/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0110-balanced-binary-tree](https://github.com/MaheshReddy2007/LeetCode-DSA/tree/master/0110-balanced-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/MaheshReddy2007/LeetCode-DSA/tree/master/0111-minimum-depth-of-binary-tree) |
+| [0112-path-sum](https://github.com/MaheshReddy2007/LeetCode-DSA/tree/master/0112-path-sum) |
 | [0543-diameter-of-binary-tree](https://github.com/MaheshReddy2007/LeetCode-DSA/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/MaheshReddy2007/LeetCode-DSA/tree/master/0572-subtree-of-another-tree) |
 ## Depth-First Search
@@ -274,6 +275,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0104-maximum-depth-of-binary-tree](https://github.com/MaheshReddy2007/LeetCode-DSA/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0110-balanced-binary-tree](https://github.com/MaheshReddy2007/LeetCode-DSA/tree/master/0110-balanced-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/MaheshReddy2007/LeetCode-DSA/tree/master/0111-minimum-depth-of-binary-tree) |
+| [0112-path-sum](https://github.com/MaheshReddy2007/LeetCode-DSA/tree/master/0112-path-sum) |
 | [0543-diameter-of-binary-tree](https://github.com/MaheshReddy2007/LeetCode-DSA/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/MaheshReddy2007/LeetCode-DSA/tree/master/0572-subtree-of-another-tree) |
 ## Binary Tree
@@ -282,6 +284,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0104-maximum-depth-of-binary-tree](https://github.com/MaheshReddy2007/LeetCode-DSA/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0110-balanced-binary-tree](https://github.com/MaheshReddy2007/LeetCode-DSA/tree/master/0110-balanced-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/MaheshReddy2007/LeetCode-DSA/tree/master/0111-minimum-depth-of-binary-tree) |
+| [0112-path-sum](https://github.com/MaheshReddy2007/LeetCode-DSA/tree/master/0112-path-sum) |
 | [0543-diameter-of-binary-tree](https://github.com/MaheshReddy2007/LeetCode-DSA/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/MaheshReddy2007/LeetCode-DSA/tree/master/0572-subtree-of-another-tree) |
 ## DP on Trees
@@ -301,6 +304,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/MaheshReddy2007/LeetCode-DSA/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/MaheshReddy2007/LeetCode-DSA/tree/master/0111-minimum-depth-of-binary-tree) |
+| [0112-path-sum](https://github.com/MaheshReddy2007/LeetCode-DSA/tree/master/0112-path-sum) |
 ## String Matching
 |  |
 | ------- |
