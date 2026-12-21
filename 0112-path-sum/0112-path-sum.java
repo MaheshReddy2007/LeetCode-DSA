@@ -13,16 +13,28 @@
  *     }
  * }
  */
+ class Pair
+ {
+    TreeNode node;
+    int sum;
+    Pair(TreeNode node,int sum)
+    {
+        this.node = node;
+        this.sum = sum;
+    }
+ }
 class Solution {
     public boolean hasPathSum(TreeNode root, int targetSum) {
-        if (root == null)
-            return false;
-
-        if (root.left == null && root.right == null) {
-            return targetSum == root.val;
+        if(root == null) return false;
+        ArrayDeque<Pair> queue = new ArrayDeque<>();
+        queue.offer(new Pair(root,targetSum));
+        while(!queue.isEmpty())
+        {
+            Pair current = queue.poll();
+            if(current.node.left == null && current.node.right == null && current.node.val == current.sum) return true;
+            if(current.node.left!=null) queue.offer(new Pair(current.node.left,current.sum - current.node.val));
+            if(current.node.right!=null) queue.offer(new Pair(current.node.right,current.sum - current.node.val));
         }
-
-        return hasPathSum(root.left, targetSum - root.val) ||
-                hasPathSum(root.right, targetSum - root.val);
+        return false;
     }
 }
