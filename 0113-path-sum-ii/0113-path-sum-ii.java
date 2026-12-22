@@ -13,33 +13,19 @@
  *     }
  * }
  */
- class Pair
- {
-    TreeNode node;
-    int sum;
-    List<Integer> list;
-    Pair(TreeNode node,int sum,List<Integer> list)
-    {
-        this.node = node;
-        this.sum = sum;
-        this.list = list;
-    }
- }
 class Solution {
+    List<List<Integer>> ans = new ArrayList<>();
     public List<List<Integer>> pathSum(TreeNode root, int targetSum) {
-        List<List<Integer>> list = new ArrayList<>();
-        if(root == null) return list;
-        ArrayDeque<Pair> queue = new ArrayDeque<>();
-        queue.offer(new Pair(root,targetSum,new ArrayList<>()));
-        while(!queue.isEmpty())
-        {
-            Pair current = queue.poll();
-            List<Integer> path = new ArrayList<>(current.list);
-            path.add(current.node.val);
-            if(current.node.left == null && current.node.right == null && current.node.val == current.sum) list.add(path);
-            if(current.node.left!=null) queue.offer(new Pair(current.node.left,current.sum - current.node.val,path));
-            if(current.node.right!=null) queue.offer(new Pair(current.node.right,current.sum - current.node.val,path));
-        }
-        return list;
+        dfs(root,targetSum,new ArrayList<>());
+        return ans;
+    }
+    private void dfs(TreeNode root,int targetSum,ArrayList<Integer> path)
+    {
+        if(root == null) return;
+        path.add(root.val);
+        if(root.left == null && root.right == null && root.val == targetSum) ans.add(new ArrayList<>(path));
+        dfs(root.left,targetSum - root.val,path);
+        dfs(root.right,targetSum - root.val,path);
+        path.remove(path.size()-1);
     }
 }
